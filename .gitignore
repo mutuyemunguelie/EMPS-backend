@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Environment — NEVER push secrets
+.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+*.log
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Database dumps
+*.dump
+*.bak
+
+# Cache
+.cache/
+*.tmp
+*.temp
+
+# Nodemon config (optional — can push if you want)
+# nodemon.json
